@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "AgentsRoom-Browser": {
+      "url": "http://127.0.0.1:52758/mcp/browser?AR_BROWSER_PROJECT_ID=proj-1795444356577-dh795x",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    },
+    "AgentsRoom-Chrome": {
+      "url": "http://127.0.0.1:52758/mcp/chrome?AR_BROWSER_PROJECT_ID=proj-1795444356577-dh795x",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    },
+    "AgentsRoom-Apps": {
+      "url": "http://127.0.0.1:52758/mcp/apps?AR_BROWSER_PROJECT_ID=proj-1795444356577-dh795x",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    },
+    "AgentsRoom-MCP": {
+      "url": "http://127.0.0.1:52758/mcp/app?AR_PROJECT_ID=proj-1795444356577-dh795x&AR_PROJECT_PATH=C%3A%5CUsers%5Cgnraj%5COneDrive%5CDesktop%5CMark-LVII",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      },
+      "timeout": 3600000
+    },
+    "AgentsRoom-Test-Runner": {
+      "url": "http://127.0.0.1:52758/mcp/test-runner?AR_BROWSER_PROJECT_ID=proj-1795444356577-dh795x&AR_PROJECT_PATH=C%3A%5CUsers%5Cgnraj%5COneDrive%5CDesktop%5CMark-LVII",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      },
+      "timeout": 3600000
+    },
+    "AgentsRoom-QA-Tester": {
+      "url": "http://127.0.0.1:52758/mcp/qa-tester?AR_BROWSER_PROJECT_ID=proj-1795444356577-dh795x",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${AGENTSROOM_MCP_SESSION}"
+      }
+    }
+  }
+}
